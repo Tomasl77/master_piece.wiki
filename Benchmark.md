@@ -8,7 +8,7 @@ Put another way, businesses hire 5 employees but only 4 show up to work; the fif
 The purpose of this tool is to share and gather knowledge in one place, in order to save time for other tasks needed more urgently.
 A developer spend a lot of time looking for existing solutions about problems. Let's facilitate their research, save time, and don't loose their focus about what needed too much.
 
-## About the needs : 
+## About the needs : 
 - Possibility to propose a specific topic
 - Option to vote for specific topic we would like to be presented
 - Select one topic, a date, and send a mail to warn the team
