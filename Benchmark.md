@@ -16,4 +16,5 @@ A developer spend a lot of time looking for existing solutions about problems. L
 - Ability to be specific to a team (ie : stack of the project)
 
 We can indeed find hundreds of platforms which propose IT learning. However, those are really intended to a large audience, and most of them are for basics learning. Some of them go further than that, but are generally paying ones.
+
 Rather that those platform, intention is to create one that the members of a team will use to share their knowledge and related to actual project. Even more, with the "Propose specific topic" features, some members can ask for a session on a package, class or very specific project related stuff.
