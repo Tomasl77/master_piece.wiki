@@ -1,1 +1,9 @@
-In Progress
+Benchmarking is an efficient way to check existing solutions about a need we have. We can also determine legitimacy of those solutions and have further opinions, may be improvement's ideas or even mistake to avoid we didn't notice.
+
+According to a McKinsey report: "Employees spend 1.8 hours every day—9.3 hours per week, on average—searching and gathering information.
+Put another way, businesses hire 5 employees but only 4 show up to work; the fifth is off searching for answers, but not contributing any value."
+
+## Purpose : 
+
+The purpose of this tool is to share and gather knowledge in one place, in order to save time for other tasks needed more urgently.
+A developer spend a lot of time looking for existing solutions about problems. Let's facilitate their research, save time, and don't loose their focus about what needed too much.
