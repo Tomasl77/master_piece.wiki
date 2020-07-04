@@ -7,3 +7,13 @@ Put another way, businesses hire 5 employees but only 4 show up to work; the fif
 
 The purpose of this tool is to share and gather knowledge in one place, in order to save time for other tasks needed more urgently.
 A developer spend a lot of time looking for existing solutions about problems. Let's facilitate their research, save time, and don't loose their focus about what needed too much.
+
+## About the needs : 
+- Possibility to propose a specific topic
+- Option to vote for specific topic we would like to be presented
+- Select one topic, a date, and send a mail to warn the team
+- Platform to post topic's presentation support
+- Ability to be specific to a team (ie : stack of the project)
+
+We can indeed find hundreds of platforms which propose IT learning. However, those are really intended to a large audience, and most of them are for basics learning. Some of them go further than that, but are generally paying ones.
+Rather that those platform, intention is to create one that the members of a team will use to share their knowledge and related to actual project. Even more, with the "Propose specific topic" features, some members can ask for a session on a package, class or very specific project related stuff.
