@@ -21,3 +21,11 @@ We can indeed find hundreds of platforms which propose IT learning. However, tho
 Rather that those platform, intention is to create one that the members of a team will use to share their knowledge and related to actual project. Even more, with the "Propose specific topic" features, some members can ask for a session on a package, class or very specific project related stuff. This is an internal company platform, accessible only to authorized peoples. Each team / unit / department can have his own platform.
 
 Due to those specificity , it's kind of hard to find already existing solution to compare with. But few of them, like [BoostHQ](https://skyprep.com/boosthq/) or [BloomFire](https://bloomfire.com/knowledge-sharing/) approaches the needs we have.
+
+
+**Insert table here**
+
+
+As we can see, theses tools have some features that we want in SYK. However, that's not sufficient to us. We need not only a solution to share and keep records of knowledge sharing sessions. We want to have a real community platform, where members can decide what topic will be choose upvoting them, not afraid to ask for specific need about stack, or project related things. 
+
+That's not all, existing solutions come with a price. Our application will be free once developed.
