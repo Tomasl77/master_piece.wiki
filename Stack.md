@@ -1,6 +1,9 @@
 # My chosen stack.
 
 ***
+<div align = "center">
+<img src = "https://github.com/Tomasl77/master_piece/blob/SyK-29/project-resources/logo/angular.png" width=100px height = 100px>
+</div>
 
 ## Front-End : _Angular_
 
@@ -18,6 +21,11 @@ Angular was an obvious choice. There's many reasons I like angular. Among them, 
 
 ***
 
+<div align = "center">
+<img src = "https://github.com/Tomasl77/master_piece/blob/SyK-29/project-resources/logo/duke.png" width=100px height = 100px>
+</div>
+
+
 ## Back-End : _Java_ 
 
 Java, Java or Java? Of course, it's Java !!! Doesn't have more to say. I love Java. Why? Check this out : 
@@ -34,9 +42,16 @@ Java, Java or Java? Of course, it's Java !!! Doesn't have more to say. I love Ja
 
 ***
 
-## Database : _Postgresql_ (RDBMS)
+<div align = "center">
+<img src = "https://github.com/Tomasl77/master_piece/blob/SyK-29/project-resources/logo/mysql.png" width=200px height = 100px>
+</div>
 
-I choose a RDBMS for several reasons : 
+
+## Database : _MySql_ (RDBMS)
+
+I choose a MySql for several reasons : 
+
+* Free !
 
 * Relational database normalization means that each fact in your data is stored only once, so you shouldn't get data anomalies.
 
