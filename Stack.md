@@ -2,7 +2,7 @@
 
 ***
 <div align = "center">
-<img src = "https://github.com/Tomasl77/master_piece/blob/SyK-29/project-resources/logo/angular.png" width=100px height = 100px>
+<img src = "https://github.com/Tomasl77/master_piece/blob/master/project-resources/logo/angular.png" width=100px height = 100px alt = "angular logo">
 </div>
 
 ## Front-End : _Angular_
@@ -22,7 +22,7 @@ Angular was an obvious choice. There's many reasons I like angular. Among them, 
 ***
 
 <div align = "center">
-<img src = "https://github.com/Tomasl77/master_piece/blob/SyK-29/project-resources/logo/duke.png" width=100px height = 100px>
+<img src = "https://github.com/Tomasl77/master_piece/blob/master/project-resources/logo/duke.png" width=100px height = 100px alt= "duke logo">
 </div>
 
 
@@ -43,7 +43,7 @@ Java, Java or Java? Of course, it's Java !!! Doesn't have more to say. I love Ja
 ***
 
 <div align = "center">
-<img src = "https://github.com/Tomasl77/master_piece/blob/SyK-29/project-resources/logo/mysql.png" width=200px height = 100px>
+<img src = "https://github.com/Tomasl77/master_piece/blob/master/project-resources/logo/mysql.png" width=150px height = 100px alt="mysql-logo">
 </div>
 
 
@@ -53,8 +53,12 @@ I choose a MySql for several reasons :
 
 * Free !
 
-* Relational database normalization means that each fact in your data is stored only once, so you shouldn't get data anomalies.
+* With the average download and installation time being less than 30 minutes, MySQL means usability from day one. I personaly use both Windows and Linux OS, and it's really easy to start with.
 
-* Data types help to ensure data in a given column is well-formed.  CHECK constraints can further validate data (if your RDBMS supports CHECK constraints).
+* MySql WorkBench provides data modeling. It's both a simple and powerful tool for developers.
+
+* MySQL is renowned for being the most secure and reliable database management system used in popular web applications like WordPress, Drupal, Joomla, Facebook and Twitter. If it's good for the first social networking site worldwide, why not me?
+
+* MySQL gives high-speed transaction processing with optimal speed. It can cache the results, which boosts read performance.
 
 * Enforcement of declarative constraints, such as NOT NULL, UNIQUE KEY, or FOREIGN KEY (yes, you can benefit from foreign keys even though you don't use joins in your queries).
